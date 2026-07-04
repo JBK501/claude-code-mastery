@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash"
+    ],
+    "deny": [
+      "Bash(curl:*)",
+      "Bash(rm:*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Write(./config/prod.*)"
+    ]
+  },
+  "outputStyle": "Intermediate Developer",
+  "plansDirectory": ".claude/plans/"
+}
