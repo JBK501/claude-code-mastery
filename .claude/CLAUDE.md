@@ -4,6 +4,11 @@
 
 ---
 
+# 추가 지침
+
+- git 워크플로우 @docs/git-instructions.md
+- 프로젝트 개요 /README.md
+
 ## 언어 및 커뮤니케이션 규칙
 
 이 프로젝트에서의 모든 커뮤니케이션과 개발 표준:
@@ -15,10 +20,11 @@
 - **변수명/함수명**: 영어 (코드 표준 준수)
 
 **예시:**
+
 ```javascript
 // 사용자 정보를 저장하는 함수
 function saveUserProfile(userData) {
-  localStorage.setItem('userProfile', JSON.stringify(userData));
+  localStorage.setItem("userProfile", JSON.stringify(userData));
 }
 ```
 
@@ -37,6 +43,7 @@ HTML5, CSS3, JavaScript, TailwindCSS를 사용하여 개발자 포트폴리오 �
 **빌드 단계 없음** — 이것은 TailwindCSS CDN을 사용하는 순수 HTML/CSS/JS 애플리케이션입니다.
 
 ### 로컬 실행:
+
 ```bash
 # 방법 1: 브라우저에서 직접 열기
 # index.html을 브라우저로 열기
@@ -50,6 +57,7 @@ python -m http.server 8000
 ```
 
 ### 개발 환경:
+
 - HTML, CSS, JavaScript 파일 직접 편집
 - 브라우저 DevTools (F12)에서 JavaScript 디버깅
 - TailwindCSS 클래스는 즉시 적용 (CDN으로 로드)
@@ -169,6 +177,7 @@ CSS 애니메이션/트랜지션 트리거
 ## 브라우저 지원
 
 다음 지원 포함 최신 브라우저 (Chrome, Firefox, Safari, Edge 15+):
+
 - ES6 JavaScript 지원 (트랜스파일링 불필요)
 - CSS Grid 및 Flexbox
 - LocalStorage
@@ -179,6 +188,7 @@ CSS 애니메이션/트랜지션 트리거
 ## 테스트 및 검증
 
 브라우저 수동 테스트:
+
 - 데스크톱 뷰 (1920px+)
 - 태블릿 뷰 (768px)
 - 모바일 뷰 (375px) — DevTools 디바이스 에뮬레이션 사용
@@ -193,6 +203,7 @@ CSS 애니메이션/트랜지션 트리거
 ## 배포
 
 **정적 호스팅 옵션:**
+
 - GitHub Pages: `gh-pages` 브랜치에 푸시
 - Netlify: GitHub 저장소 연결로 자동 배포
 - Vercel: 드래그앤드롭 또는 Git 통합
